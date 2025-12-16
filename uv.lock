@@ -1775,15 +1775,15 @@ wheels = [
 
 [[package]]
 name = "zink"
-version = "0.6.5"
+version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "faker" },
     { name = "nltk" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/06/a9/d664b9df5b7e483b169197892961382a87ee8567f1ed2ee16581136bce3d/zink-0.6.5.tar.gz", hash = "sha256:1292ba1fd0df8016293fc564dfa446dde17894cf0e88ab6f5d0e30942e3a773e", size = 32104146 }
+sdist = { url = "https://files.pythonhosted.org/packages/3e/d9/5bfc71fdd27561c47b93bcec648df178baa8e10f664086ec9219ecca90fb/zink-0.7.0.tar.gz", hash = "sha256:e4d361b4955d3219a3f90d7f5263c6f1c1aa08ac5807258b1b0549f79901f337", size = 32116299 }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/98/a2/2865f902f0e1feea0505b72354d9cd5a0553781c842a293f2a487c3636f8/zink-0.6.5-py3-none-any.whl", hash = "sha256:2d3e20786d1cbaee4e67d1f9ec3a5031cd8ee3b057bec9c0a429c9021d6afaaf", size = 24373423 },
+    { url = "https://files.pythonhosted.org/packages/38/7a/0b26b5ad7853beafa945b2602a3934a155117177e93ca78880eeb57c6552/zink-0.7.0-py3-none-any.whl", hash = "sha256:823d8a25614ec471c892d796e935f2cf4abdab4bbaa1f2ed0d21097e97ceb7cc", size = 24375911 },
 ]
 
 [package.optional-dependencies]
@@ -1810,5 +1810,5 @@ requires-dist = [
     { name = "google-generativeai", specifier = ">=0.8.5" },
     { name = "python-dotenv", specifier = ">=1.2.1" },
     { name = "streamlit", specifier = ">=1.52.1" },
-    { name = "zink", extras = ["cpu"], specifier = ">=0.6.5" },
+    { name = "zink", extras = ["cpu"], specifier = ">=0.7.0" },
 ]

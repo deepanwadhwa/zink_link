@@ -78,7 +78,7 @@ def get_gemini_response(prompt):
         return f"Error: {str(e)}"
 
 # --- Main Chat Interface ---
-st.title("🛡️ Zink + Gemini Chat")
+# st.title("Private-ish Chat")
 
 for msg in st.session_state.messages:
     with st.chat_message(msg["role"]):
