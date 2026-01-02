@@ -1,10 +1,10 @@
-# Zink Shielded Chatbot
+# Semi Private Chat with a Frontier model
 
 Welcome to the **Zink Shielded Chatbot**! This is a privacy-first chat application that lets you talk to frontier LLMs (like Gemini in this example) without giving away your personal secrets. 
 
 ## How it works
 
-Zink intercepts your message and replaces sensitive details (like names and locations) with placeholders. The sanitized message is sent to the AI, which responds without seeing your private data. You can verify what was sent at any time. 
+[Zink](https://github.com/deepanwadhwa/zink) intercepts your message and replaces sensitive details (like names and locations) with placeholders. The sanitized message is sent to the AI, which responds without seeing your private data. You can verify what was sent at any time. Latency added is sub 1 second.
 
 ## Key Features
 
